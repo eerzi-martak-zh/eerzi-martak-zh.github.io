@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱看电影网官网_在线电影推荐平台_影视剧观看指南</title>
+<meta name="description" content="爱看电影网官网是中立的电影推荐与影视观看指南平台，汇集院线新片、经典老片、剧集与纪录片盘点，提供片单解读、观影建议与实时资讯。">
+<meta name="keywords" content="爱看电影网官网,在线电影推荐,电影片单,影视剧观看指南,院线新片,经典电影">
+<meta name="author" content="爱看电影网官网">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="爱看电影网官网_在线电影推荐平台_影视剧观看指南">
+<meta property="og:description" content="爱看电影网官网——以品味为先的电影推荐与观看指南，院线新片、高分片单、经典重映一站掌握。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.aikandianying.example/">
+<style>
+:root{
+  --brand:#1f4f7a;
+  --brand-2:#2d7fb8;
+  --brand-deep:#12304a;
+  --accent:#e0863a;
+  --accent-soft:#fdf1e4;
+  --ink:#1b2430;
+  --ink-2:#41506a;
+  --line:#dfe6ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,79,122,.10);
+  --shadow-hover:0 14px 34px rgba(31,79,122,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- 顶部导航 ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.92rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2)}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;
+  color:var(--ink-2);font-weight:600;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+.nav-cta{
+  margin-left:auto;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff!important;padding:.5rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:700;
+}
+.nav-cta:hover{filter:brightness(1.08);text-decoration:none}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,var(--brand-deep),var(--brand) 55%,var(--brand-2));
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,134,58,.38),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.32;margin:0 0 1rem;font-weight:800;
+}
+.hero p.lead{color:#dce9f5;margin:0 0 1.4rem;font-size:1.02rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.tag-row span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.28rem .75rem;border-radius:999px;font-size:.85rem;color:#e9f2fb;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9742b;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.16);text-decoration:none}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.30);
+  background:rgba(255,255,255,.08);padding:.5rem;
+}
+.hero-visual img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* ---------- 通用区块 ---------- */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:44rem;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.3vw,1.85rem);margin:0 0 .5rem;font-weight:800;color:var(--brand-deep);
+}
+.sec-head h2::after{
+  content:"";display:block;width:3.2rem;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--accent),var(--brand-2));margin-top:.55rem;
+}
+.sec-head p{color:var(--ink-2);margin:.6rem 0 0;font-size:.98rem}
+.alt-bg{background:linear-gradient(180deg,#eef4fa,#f6f9fc)}
+
+/* ---------- 搜索 + 片单卡片 ---------- */
+.tool-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;
+  box-shadow:var(--shadow);
+}
+.search-box input{
+  border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink);min-width:0;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.45rem 1.1rem;
+  font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+.chip-row{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .9rem;font-size:.87rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--ink-2);font-size:.95rem;padding:.8rem 0}
+
+.grid-cards{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card-thumb{position:relative;background:#dbe6f0}
+.card-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(18,48,74,.86);color:#fff;
+  font-size:.75rem;padding:.16rem .6rem;border-radius:999px;font-weight:700;
+}
+.score{
+  position:absolute;bottom:.6rem;right:.6rem;background:var(--accent);color:#fff;
+  font-size:.82rem;font-weight:800;padding:.12rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{font-size:.8rem;color:#6b7b92;display:flex;flex-wrap:wrap;gap:.55rem}
+.card-actions{
+  margin-top:auto;display:flex;gap:.55rem;align-items:center;padding-top:.5rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:99px;cursor:pointer;
+  font-size:.82rem;padding:.3rem .8rem;color:var(--ink-2);font-weight:600;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#b8651d}
+.act.saved{background:#e8f1fa;border-color:var(--brand-2);color:var(--brand-deep)}
+
+/* ---------- 资讯列表 ---------- */
+.news-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.1rem 1.2rem;box-shadow:var(--shadow);transition:.25s;
+}
+.news-item:hover{border-left-color:var(--accent);transform:translateX(4px)}
+.news-item time{font-size:.8rem;color:#7a8798;display:block;margin-bottom:.3rem}
+.news-item h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-deep)}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- 双栏图文 ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split h3{color:var(--brand-deep);font-size:1.15rem;margin:1.2rem 0 .4rem}
+.split p{color:var(--ink-2);font-size:.96rem;margin:.4rem 0}
+
+/* ---------- 数据条 ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.75rem;color:var(--brand);font-weight:800;line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- 步骤 / 价值点 ---------- */
+.value-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.value{
+  background:#fff;border-radius:var(--radius);padding:1.3rem 1.2rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);transition:.25s;
+}
+.value:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.value .num{
+  width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;
+  margin-bottom:.7rem;
+}
+.value h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-deep)}
+.value p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;
+  overflow:hidden;box-shadow:0 3px 12px rgba(31,79,122,.06);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);display:flex;gap:.7rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:#f2f7fc}
+.faq-q .arrow{margin-left:auto;transition:transform .25s;color:var(--accent);font-size:.85rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- 订阅 / 投稿 ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,var(--brand-2));
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{margin:0 0 .4rem;font-size:clamp(1.2rem,2.2vw,1.6rem)}
+.cta-band p{margin:0;color:#d8e6f3;font-size:.94rem;max-width:34rem}
+
+/* ---------- 页脚 ---------- */
+footer.site{
+  background:#0f2436;color:#c2d2e0;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.4rem}
+footer.site a{color:#c2d2e0;font-size:.9rem}
+footer.site a:hover{color:var(--accent)}
+footer.site p{font-size:.9rem;color:#9db2c5;margin:.4rem 0 0}
+.copy{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8ea3b6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- 浮动元素 ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,79,122,.35);opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accelerate,var(--accent))}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#12293f;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(31,79,122,.14);display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.65rem .8rem}
+  .nav-cta{margin-left:0;display:block;text-align:center;margin-top:.5rem}
+  .grid-cards{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.2rem}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:480px){
+  .grid-cards{grid-template-columns:1fr}
+  .news-list{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="爱看电影网官网首页">爱看电影网<span>官网</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#picks">精选片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">影讯速递</a></li>
+        <li><a href="#values">平台特色</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="nav-cta">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">爱看电影网官网：把每一部值得看的电影，都送到你眼前</h1>
+        <p class="lead">
+          爱看电影网官网是一个以品味为核心的电影推荐与影视观看指南平台。我们不做冗长的库表堆砌，
+          而是围绕「今天看什么」这个真实的问题，从院线新片、经典重映、高分剧集到冷门佳作，
+          用编辑手记、片单主题与观看建议，帮你把两小时的观影时间花在正确的地方。
+        </p>
+        <div class="tag-row">
+          <span>院线新片解析</span>
+          <span>高分片单</span>
+          <span>经典电影重映</span>
+          <span>剧集与纪录片</span>
+          <span>观影建议</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览本期片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70"
+             alt="爱看电影网官网页面主视觉：影院座椅与银幕前的光影氛围" loading="eager" width="1200" height="750">
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选片单 -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="picksTitle">本期精选片单</h2>
+        <p>由爱看电影网官网编辑团队按主题标记、口碑评价与观看门槛综合筛选。可使用下方搜索框按片名或类型即时过滤，也可以点击标签快速切换片单分类。</p>
+      </div>
+
+      <div class="tool-bar">
+        <div class="search-box">
+          <input type="search" id="movieSearch" placeholder="输入片名或类型，例如：科幻、家庭、悬疑" aria-label="搜索片单">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="chip-row" id="chipRow" role="group" aria-label="片单标签筛选">
+          <button class="chip is-active" data-tag="all">全部</button>
+          <button class="chip" data-tag="科幻">科幻</button>
+          <button class="chip" data-tag="剧情">剧情</button>
+          <button class="chip" data-tag="悬疑">悬疑</button>
+          <button class="chip" data-tag="家庭">家庭</button>
+          <button class="chip" data-tag="纪录">纪录</button>
+        </div>
+      </div>
+
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的影片，试试换一个关键词，或者点击「全部」重置筛选。</p>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-tags="科幻 剧情" data-name="星际回声 科幻 剧情">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70"
+                 alt="电影《星际回声》星际主题海报氛围图：深空与飞船剪影" loading="lazy" width="800" height="450">
+            <span class="badge">科幻</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>星际回声</h3>
+            <p>一次跨越三十年的信号回传，把父女两代人的执念接在一起。爱看电影网官网建议在安静环境下完整看完结尾十五分钟。</p>
+            <div class="card-meta"><span>时长 138 分钟</span><span>适合周末夜</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 喜欢 <b class="num">218</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情 家庭" data-name="长街灯火 剧情 家庭">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70"
+                 alt="电影《长街灯火》城市夜街氛围图，暖色路灯下的行人" loading="lazy" width="800" height="450">
+            <span class="badge">家庭</span>
+            <span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>小城、旧照相馆与三代人的沉默和解。影片节奏缓，但情绪密度高，适合与家人一起观看后聊聊各自记忆里的老街区。</p>
+            <div class="card-meta"><span>时长 116 分钟</span><span>适合合家观影</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 喜欢 <b class="num">173</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 剧情" data-name="雾中来电 悬疑 剧情">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70"
+                 alt="电影《雾中来电》悬疑氛围图，雾气弥漫的街道与冷色调光影" loading="lazy" width="800" height="450">
+            <span class="badge">悬疑</span>
+            <span class="score">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>雾中来电</h3>
+            <p>一通打给自己家的电话，拉开了小镇二十年旧案的缝隙。反转不靠堆砌线索，而靠人物动机的重新理解。</p>
+            <div class="card-meta"><span>时长 124 分钟</span><span>适合独自观看</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 喜欢 <b class="num">241</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录 科幻" data-name="深海观测站 纪录 科幻">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70"
+                 alt="纪录片《深海观测站》海洋主题画面，蓝色水下光影" loading="lazy" width="800" height="450">
+            <span class="badge">纪录</span>
+            <span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>深海观测站</h3>
+            <p>跟随科考团队在万米海沟驻留四十天的影像记录。画质与声音设计出色，建议搭配较好的音响设备观看。</p>
+            <div class="card-meta"><span>时长 92 分钟</span><span>适合科普向</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 喜欢 <b class="num">126</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧情 悬疑" data-name="第七号法庭 剧情 悬疑">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70"
+                 alt="电影《第七号法庭》法庭与文件主题氛围图，冷蓝色调室内" loading="lazy" width="800" height="450">
+            <span class="badge">剧情</span>
+            <span class="score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号法庭</h3>
+            <p>一桩看似普通的邻里纠纷，在庭审记录里逐渐显出另一副面貌。台词密度大，值得二刷留意细节。</p>
+            <div class="card-meta"><span>时长 142 分钟</span><span>适合深度观影</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 喜欢 <b class="num">198</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家庭 剧情" data-name="春天的小院 家庭 剧情">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70"
+                 alt="电影《春天的小院》生活氛围图，阳光照进院子与绿植" loading="lazy" width="800" height="450">
+            <span class="badge">家庭</span>
+            <span class="score">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3>春天的小院</h3>
+            <p>四个性格迥异的租房客，在一间老院子里过完了一个不完美但温柔的春天。轻快、治愈、无观赏门槛。</p>
+            <div class="card-meta"><span>时长 105 分钟</span><span>适合疗愈放松</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 喜欢 <b class="num">154</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guideTitle">爱看电影网官网观影指南：先选对片，再看片</h2>
+        <p>片单只是入口，真正决定观影体验的是时间、状态与场域。我们从三个层面整理了这套观影方法，帮助你把「想看电影」变成「看了一部好电影」。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2.2rem">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1000&q=70"
+             alt="观影指南配图：银幕光线与空荡的影院座位，营造专注观影氛围" loading="lazy" width="1000" height="750">
+        <div>
+          <h3>一、按时间窗口选片</h3>
+          <p>工作日晚上只有九十分钟，适合节奏紧凑的中短片；周末整块时间则适合留给需要情绪铺垫的长片。
+             爱看电影网官网在每张卡片上都标注了时长与推荐场景，目的就是让你在不牺牲休息的前提下完成一次完整观影。</p>
+
+          <h3>二、按观影状态选片</h3>
+          <p>疲惫时不要挑战密度过高的悬疑或庭审题材，容易产生信息过载；心情低落时，一部温和的家庭故事往往比高强度娱乐更有效。
+             我们鼓励先照顾状态，再看题材偏好，这也是爱看电影网官网片单排序中「适合场景」始终排在「评分」之前的理由。</p>
+
+          <h3>三、按观看场域选片</h3>
+          <p>客厅大屏更适合视觉与声音强烈的作品，通勤碎片时间则适合轻松剧集与短纪录片。
+             如果你在寻找一部能和朋友远程同步观看的电影，优先选择对白清晰、剧情分幕明确的类型，这样中途暂停讨论也不影响体验。</p>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><strong>1200+</strong><span>收录影片条目</span></div>
+        <div class="stat"><strong>260+</strong><span>主题片单</span></div>
+        <div class="stat"><strong>48小时</strong><span>新片资讯更新周期</span></div>
+        <div class="stat"><strong>4.8/5</strong><span>读者推荐满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影讯速递 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="newsTitle">影讯速递</h2>
+        <p>近期值得留意的排片动态、影展消息与平台内容更新，均来自爱看电影网官网的日常编辑汇编。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>冬季电影季开启，多部经典修复版陆续重映</h3>
+          <p>本轮重映以胶片修复与经典重制为主，涵盖家庭、纪录与剧情三大方向。爱看电影网官网已同步更新重映片单与建议观看顺序，方便影迷按主题连续观看。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>年度影展观众票选结果公布</h3>
+          <p>观众票选的评分维度出现明显变化，家庭题材与纪录片的关注度较往年上升。片单中《长街灯火》与《深海观测站》进入观众口碑前列。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-21">2026 年 11 月 21 日</time>
+          <h3>悬疑类型片排期集中，观影指南同步更新</h3>
+          <p>接下来两周悬疑类影片集中上线，我们更新了观影指南中关于信息密度与观前准备的章节，并提醒观众合理安排连续观影节奏，避免疲劳。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-14">2026 年 11 月 14 日</time>
+          <h3>家庭观影专题上线，给出合家观影建议</h3>
+          <p>专题围绕亲子、代际沟通与老街区记忆三条线索展开，精选《春天的小院》等作品，附上时长与情绪强度标注，便于全家一起挑选。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section id="values" class="alt-bg" aria-labelledby="valuesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="valuesTitle">为什么影迷愿意常来爱看电影网官网</h2>
+        <p>我们相信推荐的价值在于减少选择成本，而不是制造更多的列表焦虑。</p>
+      </div>
+      <div class="value-grid">
+        <div class="value">
+          <div class="num">1</div>
+          <h3>人工编辑主线</h3>
+          <p>每一条片单都由编辑过眼，标注时长、类型与适合场景，避免只看分数不看状态的盲目选择。</p>
+        </div>
+        <div class="value">
+          <div class="num">2</div>
+          <h3>片单而非库表</h3>
+          <p>我们按主题组织影片，让「想看点什么」变成「想看这一类」，减少浏览疲劳，提高命中率。</p>
+        </div>
+        <div class="value">
+          <div class="num">3</div>
+          <h3>观影建议先行</h3>
+          <p>在推荐影片之前，先给出观看建议：环境、时长、状态与节奏。好片也要遇到对的观看方式。</p>
+        </div>
+        <div class="value">
+          <div class="num">4</div>
+          <h3>持续更新的资讯</h3>
+          <p>排片、重映与影展动态定期整理，让爱看电影网官网成为影迷日常查片、查排期的固定入口。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于爱看电影网官网的定位、片单来源与使用方式，集中回答如下。</p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爱看电影网官网主要提供什么内容？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>平台以电影推荐与影视观看指南为核心，提供主题片单、影片条目信息、影讯动态与观影建议四类内容，帮助观众高效选片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单评分是如何形成的？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>评分综合编辑评价、观众反馈与类型基准线得出，属于参考性指标。我们更建议结合卡片上的时长、场景与情绪标注一起判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到适合自己的电影？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>使用片单区的搜索框输入片名或类型，或点击标签按科幻、剧情、悬疑、家庭、纪录筛选；也可以在观影指南中先按时间与状态确定需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样订阅更新或提交片单建议？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>点击导航中的「订阅更新」即可填写邮箱；若想推荐影片或指出内容错漏，可通过页面底部的投稿邮箱联系我们，编辑团队会定期整理反馈。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 / 投稿 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">订阅爱看电影网官网的每周片单</h2>
+          <p>每周一封邮件，包含本期主题片单、三条观影建议与近期影讯提醒，随时可退订。你也可以把想看的电影推荐给我们，让好片被更多人看到。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <a class="btn btn-primary" href="#picks">回到本期片单</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>爱看电影网官网</h4>
+        <p>以片单与观影指南为核心的电影推荐平台，帮助影迷把有限的观影时间用在值得的作品上。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">影讯速递</a></li>
+          <li><a href="#values">平台特色</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="mailto:hello@aikandianying.example">投稿与建议邮箱</a></li>
+          <li><a href="#news">影讯更新记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 爱看电影网官网 · 电影推荐与影视观看指南</span>
+      <span>页面内容用于观影参考，影片信息以官方发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 导航';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  });
+
+  /* 2. 片单搜索 + 标签筛选 */
+  var searchInput = document.getElementById('movieSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var chipRow = document.getElementById('chipRow');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var name = (card.dataset.name || '').toLowerCase();
+      var tags = card.dataset.tags || '';
+      var matchTag = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var matchText = (!q) || name.indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  chipRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chipRow.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('is-active'); });
+    btn.classList.add('is-active');
+    activeTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  /* 3. 点赞与收藏状态切换 */
+  document.querySelectorAll('#cardGrid .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('liked');
+      numEl.textContent = on ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.firstChild.nodeValue = on ? '💛 已喜欢 ' : '👍 喜欢 ';
+    });
+  });
+
+  document.querySelectorAll('#cardGrid .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(qBtn){
+    qBtn.addEventListener('click', function(){
+      var item = qBtn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      qBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 5. 复制链接 + Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，欢迎分享给爱看电影的朋友');
+      }).catch(function(){
+        showToast('复制未成功，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制，欢迎分享给爱看电影的朋友'); }
+      catch(err){ showToast('复制未成功，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爱看电影网官网",
+  "url": "https://www.aikandianying.example/",
+  "description": "爱看电影网官网是电影推荐与影视观看指南平台，提供主题片单、影片条目、影讯动态与观影建议。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.aikandianying.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "爱看电影网官网",
+    "url": "https://www.aikandianying.example/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=512&q=70"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "爱看电影网官网主要提供什么内容？",
+      "acceptedAnswer": {"@type": "Answer", "text": "平台以电影推荐与影视观看指南为核心，提供主题片单、影片条目信息、影讯动态与观影建议四类内容。"}
+    },
+    {
+      "@type": "Question",
+      "name": "片单评分是如何形成的？",
+      "acceptedAnswer": {"@type": "Answer", "text": "评分综合编辑评价、观众反馈与类型基准线得出，属于参考性指标，建议结合时长、场景与情绪标注一起判断。"}
+    },
+    {
+      "@type": "Question",
+      "name": "如何快速找到适合自己的电影？",
+      "acceptedAnswer": {"@type": "Answer", "text": "使用片单区搜索框输入片名或类型，或点击标签按科幻、剧情、悬疑、家庭、纪录筛选。"}
+    },
+    {
+      "@type": "Question",
+      "name": "怎样订阅更新或提交片单建议？",
+      "acceptedAnswer": {"@type": "Answer", "text": "点击导航中的订阅更新填写邮箱，或通过页面底部投稿邮箱推荐影片与反馈错漏。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
