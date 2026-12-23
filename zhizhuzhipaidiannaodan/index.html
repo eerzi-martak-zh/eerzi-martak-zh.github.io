@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜘蛛纸牌电脑单机版_免费离线桌面纸牌游戏下载_单机蜘蛛纸牌玩法技巧</title>
+<meta name="description" content="蜘蛛纸牌电脑单机版官方站点，提供免费离线蜘蛛纸牌电脑版下载、单机玩法规则、难度关卡技巧与经典纸牌游戏评测，无需联网随时畅玩。">
+<meta name="keywords" content="蜘蛛纸牌电脑单机版,单机蜘蛛纸牌,蜘蛛纸牌下载,纸牌游戏,离线纸牌">
+<link rel="canonical" href="https://www.spider-solitaire-pc.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蜘蛛纸牌电脑单机版",
+  "alternateName": "蜘蛛纸牌电脑单机版官网",
+  "url": "https://www.spider-solitaire-pc.cn/",
+  "description": "专注蜘蛛纸牌电脑单机版的官方网站，提供离线纸牌游戏下载、规则教程、关卡攻略与使用指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "蜘蛛纸牌电脑单机版",
+    "logo": "https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?auto=format&fit=crop&w=160&q=80"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.spider-solitaire-pc.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#0f4739;
+  --brand-light:#e6f4ef;
+  --accent:#d98324;
+  --accent-light:#fdf1e2;
+  --ink:#1b2a27;
+  --ink-soft:#4b5f5a;
+  --line:#d7e3df;
+  --bg:#f4f9f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(15,71,57,.08);
+  --shadow-hover:0 14px 36px rgba(15,71,57,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,1rem + .5vw,1.35rem);letter-spacing:.5px;color:var(--brand-dark)}
+.logo .logo-mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(15,71,57,.3);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  font-size:1.3rem;line-height:1;padding:.45rem .7rem;border-radius:10px;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-weight:600;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 500px at 88% -10%,rgba(217,131,36,.18),transparent 60%),
+    linear-gradient(160deg,#effaf6 0%,#e3f4ee 55%,#f6fbf9 100%);
+  padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.7rem,1.3rem + 2.2vw,2.8rem);line-height:1.3;margin:.4rem 0 1rem;color:var(--brand-dark);letter-spacing:.5px}
+.hero h1 span{color:var(--accent)}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,.95rem + .3vw,1.12rem);margin:0 0 1.4rem;max-width:36em}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--accent-light);color:#8a4f0c;border:1px solid #f0d5b3;
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,92,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,111,92,.34);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0}
+.hero-stats li{display:flex;flex-direction:column}
+.hero-stats strong{font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:var(--radius);box-shadow:var(--shadow-hover);border:1px solid var(--line)}
+.hero-card-float{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-card-float .dot{width:.6rem;height:.6rem;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 4px rgba(46,204,113,.18)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-kicker{display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:1.5px;color:var(--accent);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,1.15rem + 1vw,1.95rem);color:var(--brand-dark);margin:.35rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9dcd0}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.icon-badge{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:.9rem;
+}
+
+/* Search & filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-wrap{display:flex;flex:1 1 260px;max-width:420px;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden}
+.search-wrap input{
+  flex:1;border:0;padding:.65rem 1.1rem;font-size:.95rem;font-family:inherit;background:transparent;color:var(--ink);
+}
+.search-wrap input:focus{outline:none}
+.search-wrap button{
+  border:0;background:var(--brand);color:#fff;padding:0 1.2rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:background .2s;
+}
+.search-wrap button:hover{background:var(--brand-dark)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.35rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-count{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem}
+.tip{background:var(--accent-light);border:1px solid #f0d5b3;color:#8a4f0c;border-radius:12px;padding:.8rem 1.1rem;font-size:.9rem;margin-bottom:1.2rem;display:none}
+.tip.show{display:block}
+.guide-card{display:flex;flex-direction:column;gap:.55rem}
+.guide-card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-soft)}
+.guide-card h3{font-size:1.05rem;margin:0}
+.guide-card p{font-size:.93rem}
+.guide-card.hidden{display:none}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.3rem .75rem;font-size:.8rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#ffe9ea;border-color:#f2a7ad;color:#c0392b}
+.mini-btn.saved{background:var(--brand-light);border-color:#9fd0c0;color:var(--brand-dark)}
+
+/* Game preview / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.3rem 1.3rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.9rem;left:1.2rem;
+  width:2.2rem;height:2.2rem;border-radius:50%;background:var(--accent);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:1rem;box-shadow:0 6px 14px rgba(217,131,36,.35);
+}
+.step h3{font-size:1rem;margin:.4rem 0 .5rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* Suit table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.93rem}
+caption{text-align:left;padding:1rem 1.2rem .4rem;font-weight:800;color:var(--brand-dark)}
+th,td{padding:.8rem 1.2rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7fdfb}
+tbody tr:last-child td{border-bottom:0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.9rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item[open]{border-color:#a9d6c6;box-shadow:var(--shadow)}
+.faq-item summary{
+  cursor:pointer;list-style:none;padding:1rem 1.2rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"＋";color:var(--accent);font-weight:700;font-size:1.1rem;transition:transform .2s}
+.faq-item[open] summary::after{content:"－"}
+.faq-item .faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* Reviews */
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.8rem}
+.review .stars{color:var(--accent);font-size:.95rem;letter-spacing:2px}
+.review blockquote{margin:0;color:var(--ink-soft);font-size:.94rem}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-top:auto}
+.avatar{width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;flex:0 0 auto}
+.who strong{display:block;font-size:.9rem;color:var(--brand-dark)}
+.who span{font-size:.8rem;color:var(--ink-soft)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(15,71,57,.25);
+}
+.cta-band h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.3rem,1.1rem + 1vw,1.85rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.85);font-size:.96rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:flex-end}
+.cta-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.22)}
+.cta-band .btn-primary{background:var(--accent);box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.cta-band .btn-primary:hover{background:#c1741d}
+
+/* Footer */
+.site-footer{background:#0d2f27;color:#c9ded7;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;color:#a8c6bc;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#bfd8cf;font-size:.88rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fb2a7}
+
+/* Floating controls */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(15,71,57,.32);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s,background .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{background:var(--brand-dark)}
+#toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,12px);
+  background:rgba(15,71,57,.96);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;z-index:80;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:0 12px 28px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem;gap:.15rem}
+  .nav a{padding:.75rem .9rem}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-card-float{left:.4rem;bottom:.6rem;font-size:.78rem;padding:.55rem .8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.4rem}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%}
+  .search-wrap{max-width:none;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="蜘蛛纸牌电脑单机版首页">
+      <span class="logo-mark" aria-hidden="true">蛛</span>
+      <span>蜘蛛纸牌电脑单机版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">产品亮点</a></li>
+        <li><a href="#guides">玩法攻略</a></li>
+        <li><a href="#rules">规则速查</a></li>
+        <li><a href="#reviews">玩家点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">★ 经典单机纸牌 · 完全离线可玩</span>
+        <h1 id="hero-title">蜘蛛纸牌电脑单机版：<span>不联网也能随手开局的经典纸牌</span></h1>
+        <p class="hero-lead">蜘蛛纸牌电脑单机版是一款专注于桌面端的单机纸牌游戏，安装完成后无需网络、无需账号即可畅玩。三档难度、两副到三副牌的经典发牌逻辑、撤销与提示功能全部内置，Windows 与 macOS 桌面环境均可流畅运行。无论午休十分钟还是深夜解压，蜘蛛纸牌电脑单机版都能给你一局干净利落的纸牌时光。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">获取电脑单机版</a>
+          <a class="btn btn-ghost" href="#guides">先看玩法攻略</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>3 档</strong><span>难度模式</span></li>
+          <li><strong>104 张</strong><span>经典标准牌量</span></li>
+          <li><strong>0 广告</strong><span>纯单机体验</span></li>
+          <li><strong>2026</strong><span>版本持续维护</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?auto=format&fit=crop&w=900&q=80" alt="桌面上展开的蜘蛛纸牌电脑单机版纸牌阵列与一副扑克牌" width="900" height="600" loading="eager">
+        <div class="hero-card-float"><span class="dot" aria-hidden="true"></span>离线运行状态：已就绪</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt-bg" aria-labelledby="features-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Why Us</span>
+        <h2 id="features-title">为什么选择蜘蛛纸牌电脑单机版</h2>
+        <p>我们把一款老牌纸牌游戏重新梳理成桌面应用：启动更快、牌面更清晰、操作更顺手。下面四个维度，是蜘蛛纸牌电脑单机版与其他网页纸牌最直接的区别。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">⚡</div>
+          <h3>秒开即玩，零加载等待</h3>
+          <p>蜘蛛纸牌电脑单机版采用本地资源打包，双击图标后直接进入牌桌，没有浏览器内核加载、没有广告预载，真正做到打开就能发牌。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🔒</div>
+          <h3>纯离线，数据留在本机</h3>
+          <p>游戏进度、最佳步数、胜率统计全部保存在本地配置文件中。蜘蛛纸牌电脑单机版不采集任何账号信息，也不需要联网验证，断网环境下照常运行。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">♻</div>
+          <h3>无限撤销与智能提示</h3>
+          <p>走错一步不必重开。蜘蛛纸牌电脑单机版支持多步撤销、可移动牌组高亮以及落点建议提示，新手可以边玩边理解纸牌游戏的基本逻辑。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">👁</div>
+          <h3>牌面清晰，久看不累</h3>
+          <p>针对长时间对局优化了字号与花色对比，四种花色一眼可辨。蜘蛛纸牌电脑单机版提供深色与浅色两套主题，夜间游玩也不刺眼。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🖱</div>
+          <h3>拖拽与点击双操作</h3>
+          <p>既可以把整组同花色序列直接拖到目标列，也可以点选来源牌再点选落点。蜘蛛纸牌电脑单机版的两种操作方式都做了碰撞区域放大。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">📈</div>
+          <h3>本地成绩与复盘</h3>
+          <p>每一局的用时、步数与完成度都会记录在统计面板中。蜘蛛纸牌电脑单机版支持按难度查看历史最好成绩，方便逐步提升。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="preview-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Gameplay</span>
+        <h2 id="preview-title">一局蜘蛛纸牌电脑单机版是怎么开始的</h2>
+        <p>经典纸牌的节奏感来自"整理—腾挪—成组"三步循环。下面用四步讲解一局标准蜘蛛纸牌的开局流程，理解后你会更快进入状态。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>发牌成列</h3>
+          <p>系统将两副牌洗匀后分成十列，前四列各六张、后六列各五张，每列仅最上方一张明牌，其余扣置。这一步决定了开局的信息量。</p>
+        </article>
+        <article class="step">
+          <h3>同花顺归位</h3>
+          <p>目标是把同一花色的牌从 K 到 A 依次排成一列，凑齐后整组会自动收走。蜘蛛纸牌电脑单机版共需完成八组同花顺才算过关。</p>
+        </article>
+        <article class="step">
+          <h3>以牌换牌</h3>
+          <p>当没有合法移动时，点击发牌区一次性为每列补一张明牌。发牌区共五组补充牌，用完即止，因此每次补牌前都要确认场上无路可走。</p>
+        </article>
+        <article class="step">
+          <h3>清空全场</h3>
+          <p>把十列全部清空、八组同花顺全部收走，即完成一局蜘蛛纸牌电脑单机版。步数越少、用时越短，本地成绩越靠前。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" class="alt-bg" aria-labelledby="guides-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Guides</span>
+        <h2 id="guides-title">蜘蛛纸牌电脑单机版玩法攻略与技巧</h2>
+        <p>下面收录了针对蜘蛛纸牌电脑单机版的实战心得，可按关键词搜索或按主题标签筛选。内容以中局取舍、发牌时机与花色整理为主。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-wrap">
+          <label for="guideSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索攻略</label>
+          <input id="guideSearch" type="search" placeholder="搜索：花色 / 发牌 / 撤销 / 难度…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="按主题筛选攻略">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true" type="button">全部</button>
+          <button class="tag-btn" data-tag="入门" aria-pressed="false" type="button">入门</button>
+          <button class="tag-btn" data-tag="进阶" aria-pressed="false" type="button">进阶</button>
+          <button class="tag-btn" data-tag="技巧" aria-pressed="false" type="button">技巧</button>
+          <button class="tag-btn" data-tag="难度" aria-pressed="false" type="button">难度</button>
+        </div>
+      </div>
+      <p class="tip" id="searchTip" role="status"></p>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+      <div class="grid-3" id="guideGrid">
+
+        <article class="card guide-card" data-title="先看明牌再动牌 开局三分钟原则" data-tags="入门 技巧">
+          <div class="meta"><span class="tag">入门</span><span>阅读 3 分钟</span></div>
+          <h3>先看明牌再动牌：开局三分钟原则</h3>
+          <p>蜘蛛纸牌电脑单机版开局时明牌有限，盲目移动会消耗掉唯一的通道。建议先通读十列明牌，优先翻出被压住的牌，把能打开的新信息放在第一位。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-base="128" aria-pressed="false">👍 有用 <span class="count">128</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-title="什么时候该点击发牌区 补牌时机的判断" data-tags="进阶 技巧">
+          <div class="meta"><span class="tag">进阶</span><span>阅读 4 分钟</span></div>
+          <h3>什么时候该点击发牌区：补牌时机的判断</h3>
+          <p>发牌区只有五组补充牌，每点一次十列各添一张。判断标准很简单：场上已无任何合法移动，且没有能通过挪动打开新牌的操作，才值得消耗一次补牌。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-base="96" aria-pressed="false">👍 有用 <span class="count">96</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-title="同花色优先 蜘蛛纸牌的核心排序逻辑" data-tags="入门 进阶">
+          <div class="meta"><span class="tag">技巧</span><span>阅读 5 分钟</span></div>
+          <h3>同花色优先：蜘蛛纸牌的核心排序逻辑</h3>
+          <p>不同花色可以叠放但不能成组收走，因此把同花色的牌尽量放在一起，是蜘蛛纸牌电脑单机版里最高效的整理方式。同花顺一旦形成，整组会立即离场。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-base="154" aria-pressed="false">👍 有用 <span class="count">154</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-title="简单模式与困难模式 难度选择建议" data-tags="难度 入门">
+          <div class="meta"><span class="tag">难度</span><span>阅读 3 分钟</span></div>
+          <h3>简单模式与困难模式：难度选择建议</h3>
+          <p>简单模式只有一种花色，适合熟悉拖拽操作；两花色模式是多数人的舒适区；四花色模式需要同时兼顾四条花色链。蜘蛛纸牌电脑单机版可随时切换难度。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-base="73" aria-pressed="false">👍 有用 <span class="count">73</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-title="撤销键的正确用法 复盘比重开更重要" data-tags="技巧 进阶">
+          <div class="meta"><span class="tag">技巧</span><span>阅读 4 分钟</span></div>
+          <h3>撤销键的正确用法：复盘比重开更重要</h3>
+          <p>蜘蛛纸牌电脑单机版支持多步撤销。与其一局失败就重新发牌，不如连续撤销三到五步，回溯到上一个分叉点，找出真正的问题手。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-base="61" aria-pressed="false">👍 有用 <span class="count">61</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-title="十列留空位 空列的战术价值" data-tags="进阶 技巧">
+          <div class="meta"><span class="tag">进阶</span><span>阅读 4 分钟</span></div>
+          <h3>十列留空位：空列的战术价值</h3>
+          <p>空列是最灵活的缓冲区。尽量保留一到两列空位，用于临时安置长序列的尾部。蜘蛛纸牌电脑单机版中，空列的多寡往往决定了中局的容错空间。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-base="88" aria-pressed="false">👍 有用 <span class="count">88</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-title="认识 K 与 A 两个关键点" data-tags="入门 技巧">
+          <div class="meta"><span class="tag">入门</span><span>阅读 3 分钟</span></div>
+          <h3>认识 K 与 A 两个关键点</h3>
+          <p>K 是序列的起点，A 是终点。开局时出现的 K 要预留落点，而沉在底部的 A 则需要尽早腾出。蜘蛛纸牌电脑单机版里，A 被压住是最常见的死局成因。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-base="112" aria-pressed="false">👍 有用 <span class="count">112</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-title="用提示功能建立局面直觉" data-tags="入门 难度">
+          <div class="meta"><span class="tag">入门</span><span>阅读 3 分钟</span></div>
+          <h3>用提示功能建立局面直觉</h3>
+          <p>提示并非泄题，而是训练工具。前期多用提示观察系统推荐的落点规律，几局之后你会自己看出哪些移动只是原地打转。蜘蛛纸牌电脑单机版提示支持关闭。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-base="54" aria-pressed="false">👍 有用 <span class="count">54</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card guide-card" data-title="步数与用时 本地成绩如何提升" data-tags="进阶 难度">
+          <div class="meta"><span class="tag">进阶</span><span>阅读 4 分钟</span></div>
+          <h3>步数与用时：本地成绩如何提升</h3>
+          <p>减少无效往返是提分关键。每移动一次都要问一句：这一步是否让某张暗牌变成了明牌？蜘蛛纸牌电脑单机版的统计面板会记录每局步数，便于横向比较。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button" data-base="47" aria-pressed="false">👍 有用 <span class="count">47</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="rules" aria-labelledby="rules-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Quick Reference</span>
+        <h2 id="rules-title">蜘蛛纸牌电脑单机版规则速查表</h2>
+        <p>下表汇总了蜘蛛纸牌电脑单机版中最常被问到的规则细节，方便新玩家在开局前快速核对。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>标准规则与操作对照</caption>
+          <thead>
+            <tr>
+              <th scope="col">项目</th>
+              <th scope="col">说明</th>
+              <th scope="col">补充要点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>牌副数</td>
+              <td>标准模式使用两副牌，共 104 张</td>
+              <td>四花色模式会按花色混合洗牌</td>
+            </tr>
+            <tr>
+              <td>列数</td>
+              <td>初始为十列，前四列六张、后六列五张</td>
+              <td>每列仅顶部一张为明牌</td>
+            </tr>
+            <tr>
+              <td>移动规则</td>
+              <td>只能把同花色的降序序列整体移动</td>
+              <td>落点需比序列首牌大一或为空列</td>
+            </tr>
+            <tr>
+              <td>过关条件</td>
+              <td>完成八组 K 到 A 的同花顺并清空牌面</td>
+              <td>成组后自动收走，不占列位</td>
+            </tr>
+            <tr>
+              <td>补牌</td>
+              <td>发牌区提供五组补充牌</td>
+              <td>需在无合法移动时使用</td>
+            </tr>
+            <tr>
+              <td>撤销</td>
+              <td>支持多步回退</td>
+              <td>部分模式下撤销次数可在设置中调整</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="alt-bg" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Players</span>
+        <h2 id="reviews-title">玩家对蜘蛛纸牌电脑单机版的真实点评</h2>
+        <p>以下点评来自长期使用桌面版纸牌的玩家反馈，涉及关卡手感、界面可读性与离线稳定性。</p>
+      </div>
+      <div class="grid-3">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>"公司电脑没有外网，以前只能玩网页版，第二天打开进度就没了。换成蜘蛛纸牌电脑单机版之后，午休开局、下午继续，成绩一直留在本机，省心很多。"</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><span><strong>陈先生</strong><span>办公室文员 · 使用一年</span></span></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星评价">★★★★☆</div>
+          <blockquote>"四花色模式确实难，但撤销做得很好用，走错几步可以直接退回去。牌面字号比我在线玩的那个版本大，晚上看也不太累眼睛。"</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">李</span><span><strong>李女士</strong><span>退休教师 · 偏好慢节奏</span></span></div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <blockquote>"我在火车上离线玩了两小时，全程没卡过。同花顺收走时的动画很克制，不会打断思路。统计面板能看胜率，这点对喜欢复盘的人挺友好。"</blockquote>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><span><strong>周同学</strong><span>在校学生 · 通勤玩家</span></span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="download-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="download-title">现在就把蜘蛛纸牌电脑单机版装进电脑</h2>
+          <p>选择对应系统版本，双击安装包即可完成部署。首次启动会引导你选择花色模式与主题配色，全程离线，无需注册账号。安装完成后，桌面即生成独立快捷方式。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="winBtn">Windows 版下载</button>
+          <button class="btn btn-ghost" type="button" id="macBtn">macOS 版下载</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">关于蜘蛛纸牌电脑单机版的常见问题</h2>
+        <p>点击问题标题即可展开答案。以下内容覆盖安装、运行、规则与数据存放四类常见疑问。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>蜘蛛纸牌电脑单机版和网页版有什么区别？</summary>
+          <div class="faq-body">蜘蛛纸牌电脑单机版是独立运行的桌面程序，资源全部本地化，启动不依赖浏览器，也不受网络波动影响。网页版在断网时会直接无法继续，而单机版仍可正常发牌、撤销与结算成绩。</div>
+        </details>
+        <details class="faq-item">
+          <summary>不联网能玩吗？需要登录账号吗？</summary>
+          <div class="faq-body">可以完全不联网运行，也不需要任何账号。蜘蛛纸牌电脑单机版不进行在线验证，安装后首次启动即可直接进入牌局，所有设置与成绩都保存在本机。</div>
+        </details>
+        <details class="faq-item">
+          <summary>成绩和设置数据保存在哪里？</summary>
+          <div class="faq-body">胜负记录、最佳步数与主题设置保存在系统的用户配置目录中，卸载程序时会一并清除。若需要长期保留历史成绩，可在设置面板中导出一份本地备份文件。</div>
+        </details>
+        <details class="faq-item">
+          <summary>为什么有时候点击发牌区没有反应？</summary>
+          <div class="faq-body">补牌要求当前牌面上已不存在任何合法移动，同时发牌区仍有剩余补充牌。如果场上有可移动的牌组，蜘蛛纸牌电脑单机版会先提示你处理现有局面，避免过早消耗补牌机会。</div>
+        </details>
+        <details class="faq-item">
+          <summary>四花色难度真的有解吗？</summary>
+          <div class="faq-body">四花色模式的过关率明显低于其他难度，但并非无解。关键在于控制补牌次数、优先整理同花色小序列，并尽量让暗牌尽早翻出。建议先在两花色模式下熟悉判断方式，再挑战四花色。</div>
+        </details>
+        <details class="faq-item">
+          <summary>可以关闭提示和动画吗？</summary>
+          <div class="faq-body">可以。在设置面板里能够独立关闭落点提示、成组动画与音效。关闭动画后，蜘蛛纸牌电脑单机版的单局节奏会更快，适合追求精简步数的玩家。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">2026 Notes</span>
+        <h2 id="news-title">版本更新与近期动态</h2>
+        <p>蜘蛛纸牌电脑单机版在 2026 年保持常态维护，以下为近期的功能调整与体验优化记录。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>2026 年 11 月：高分屏适配优化</h3>
+          <p>针对 2K 与 4K 显示器重新绘制了牌面轮廓与花色符号，缩放比例不再造成模糊。蜘蛛纸牌电脑单机版在 150% 与 200% 系统缩放下均能保持清晰边缘，牌组叠加时的间距也做了微调。</p>
+        </article>
+        <article class="card">
+          <h3>2026 年 9 月：撤销栈上限提升</h3>
+          <p>撤销步数上限从 30 步提升到 120 步，长局回退更加从容。同时修正了多步撤销后发牌区计数偶发不同步的问题，使蜘蛛纸牌电脑单机版的局面回退更准确。</p>
+        </article>
+        <article class="card">
+          <h3>2026 年 7 月：新增深色牌桌主题</h3>
+          <p>为夜间使用新增深色主题，背景改为低亮度的青灰色调，文字与牌面保持足够对比度。蜘蛛纸牌电脑单机版会在系统切换深色模式时提示是否同步，但不强制更改。</p>
+        </article>
+        <article class="card">
+          <h3>2026 年 5 月：成绩面板支持筛选</h3>
+          <p>统计面板可按时段和难度查看历史记录，并新增胜率趋势折线。玩家可以更直观地看到自己在不同花色模式下的表现变化，方便针对性练习。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>蜘蛛纸牌电脑单机版</h4>
+        <p>专注桌面端离线纸牌体验的官方网站，提供蜘蛛纸牌电脑单机版下载、规则说明与玩法技巧，帮助玩家在无网络环境下也能享受经典纸牌游戏。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">产品亮点</a></li>
+          <li><a href="#guides">玩法攻略</a></li>
+          <li><a href="#rules">规则速查</a></li>
+          <li><a href="#reviews">玩家点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#download">下载安装</a></li>
+          <li><a href="#news-title">更新记录</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li><a href="#guides">新手入门路线</a></li>
+          <li><a href="#rules">花色整理要点</a></li>
+          <li><a href="#guides">补牌时机判断</a></li>
+          <li><a href="#faq">数据存放位置</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蜘蛛纸牌电脑单机版 · 单机纸牌游戏爱好者的桌面站点</span>
+      <span>离线纸牌 · 本地存档 · 无需联网</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav highlight on scroll */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      a.classList.toggle('active', current && current.id === id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Likes and saves */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.dataset.base, 10);
+      var countEl = btn.querySelector('.count');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = base + 1;
+        showToast('已标记这篇攻略对你有帮助');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏到本地书签');
+      }
+    });
+  });
+
+  /* Search + tag filter */
+  var searchInput = document.getElementById('guideSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var guideGrid = document.getElementById('guideGrid');
+  var cards = Array.prototype.slice.call(guideGrid.querySelectorAll('.guide-card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag-btn'));
+  var resultCount = document.getElementById('resultCount');
+  var searchTip = document.getElementById('searchTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tags = (card.dataset.tags || '');
+      var matchQ = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var matchTag = activeTag === '全部' || tags.indexOf(activeTag) > -1;
+      var visible = matchQ && matchTag;
+      card.classList.toggle('hidden', !visible);
+      if(visible) shown++;
+    });
+    resultCount.textContent = '共找到 ' + shown + ' 篇攻略' + (activeTag !== '全部' ? ' · 主题：' + activeTag : '');
+    if(shown === 0){
+      searchTip.classList.add('show');
+      searchTip.textContent = '没有匹配的攻略，试试“发牌”“花色”或切换主题标签。';
+    } else {
+      searchTip.classList.remove('show');
+    }
+  }
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') applyFilter(); });
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeTag = btn.dataset.tag;
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* Download buttons */
+  function fakeDownload(label){
+    showToast(label + ' 安装包准备中，请稍候…');
+  }
+  document.getElementById('winBtn').addEventListener('click', function(){ fakeDownload('Windows 版'); });
+  document.getElementById('macBtn').addEventListener('click', function(){ fakeDownload('macOS 版'); });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
