@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>李蓉蓉宋雨川传媒视频_双人出镜短片作品集_幕后创作与人物影像</title>
+<meta name="description" content="李蓉蓉宋雨川传媒视频官方主页，聚焦双人出镜短片的策划、拍摄与后期，呈现人物访谈、城市纪实与品牌影像作品，含幕后解析与最新动态。">
+<meta name="keywords" content="李蓉蓉宋雨川传媒视频,双人出镜短片,人物访谈影像,城市纪实视频,幕后创作解析,品牌影像作品">
+<meta name="author" content="李蓉蓉宋雨川传媒视频">
+<meta name="theme-color" content="#12303c">
+<meta property="og:title" content="李蓉蓉宋雨川传媒视频_双人出镜短片作品集">
+<meta property="og:description" content="李蓉蓉宋雨川以双人出镜的方式记录真实人物与城市现场，呈现有温度的传媒视频作品与幕后创作细节。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#12303c;
+  --brand-soft:#e6f2f5;
+  --accent:#d9863b;
+  --accent-soft:#fdf1e4;
+  --ink:#1c2a30;
+  --ink-2:#4a5b63;
+  --line:#d3e0e4;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,48,60,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(0.95rem,0.9rem + 0.2vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* 顶部进度与跳转 */
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:60;transition:width .1s linear;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--brand-deep);cursor:pointer;background:#fff;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center;}
+.nav a{
+  padding:.45rem .75rem;border-radius:999px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;transition:background .2s,color .2s;cursor:pointer;
+  background:none;border:0;font-family:inherit;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(circle at 85% 15%,#d8eef4 0,rgba(216,238,244,0) 55%),
+             radial-gradient(circle at 10% 90%,#fbeede 0,rgba(251,238,222,0) 50%),
+             var(--bg);
+  padding:clamp(2rem,6vw,4.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-soft);
+  color:var(--brand-deep);font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  padding:.3rem .8rem;border-radius:999px;border:1px solid #cde4ea;
+}
+.hero h1{
+  font-size:clamp(1.7rem,1.1rem + 2.6vw,2.9rem);
+  line-height:1.25;margin:.9rem 0 .8rem;color:var(--brand-deep);letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,0.95rem + 0.3vw,1.12rem);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,139,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1rem .9rem;
+  background:linear-gradient(transparent,rgba(18,48,60,.85));
+  color:#fff;font-size:.82rem;
+}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;
+  border-top:1px dashed var(--line);padding-top:1.2rem;
+}
+.stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);}
+.stats div span{font-size:.82rem;color:var(--ink-2);}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.section-head{max-width:44rem;margin-bottom:1.8rem;}
+.section-head span.kicker{
+  display:inline-block;color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,1.05rem + 1.2vw,2rem);color:var(--brand-deep);
+  margin:.5rem 0 .6rem;line-height:1.3;
+}
+.section-head h3{font-size:1.05rem;color:var(--brand-deep);margin:1rem 0 .3rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.2rem,3vw,2.2rem);align-items:start;}
+.about-photo{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-photo img{aspect-ratio:16/10;object-fit:cover;}
+.text-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;}
+.text-card p{color:var(--ink-2);margin:.6rem 0 0;}
+.pill-list{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0 0;}
+.pill-list li{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.25rem .8rem;font-size:.83rem;font-weight:600;}
+
+/* 作品 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.87rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  width:clamp(140px,20vw,220px);padding:.45rem .8rem;border:1px solid var(--line);
+  border-radius:999px;font-family:inherit;font-size:.88rem;background:#fff;color:var(--ink);
+}
+.search-feedback{width:100%;font-size:.85rem;color:var(--ink-2);margin-top:-.6rem;}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.3rem;}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcdce4;}
+.work-card figure{margin:0;position:relative;overflow:hidden;}
+.work-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;}
+.work-card:hover img{transform:scale(1.05);}
+.work-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,48,60,.82);color:#fff;
+  font-size:.73rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.work-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.work-body h3{margin:0;font-size:1.03rem;color:var(--brand-deep);line-height:1.4;}
+.work-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+.work-meta{font-size:.78rem;color:#7b8c94;letter-spacing:.02em;}
+.work-actions{display:flex;gap:.5rem;align-items:center;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.8rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:#fdeee9;border-color:#f0b8a2;color:#c0501f;}
+.mini-btn.saved{background:var(--brand-soft);border-color:#a9cfda;color:var(--brand-deep);}
+.empty-note{color:var(--ink-2);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);padding:1.2rem;font-size:.92rem;}
+
+/* 幕后流程 */
+.process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;position:relative;transition:border-color .2s ease,transform .2s ease;
+}
+.step:hover{border-color:#bcdce4;transform:translateY(-3px);}
+.step .num{
+  display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* 精选影像 */
+.banner{
+  border-radius:22px;overflow:hidden;position:relative;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.15fr .85fr;background:var(--card);
+}
+.banner img{width:100%;height:100%;object-fit:cover;min-height:260px;}
+.banner-text{padding:clamp(1.3rem,3vw,2.2rem);display:flex;flex-direction:column;justify-content:center;gap:.7rem;}
+.banner-text h2{font-size:clamp(1.3rem,1rem + 1vw,1.75rem);color:var(--brand-deep);margin:0;line-height:1.35;}
+.banner-text p{color:var(--ink-2);margin:0;font-size:.95rem;}
+.quote-strip{margin-top:1.2rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;}
+.quote{
+  background:var(--accent-soft);border:1px solid #f2ddc8;border-radius:var(--radius);
+  padding:1rem 1.1rem;font-size:.9rem;color:#6b4a2c;
+}
+.quote strong{display:block;color:#8a5a29;font-size:.86rem;margin-top:.5rem;}
+
+/* 动态 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.2rem;transition:border-left-color .2s ease;
+}
+.news-item:hover{border-left-color:var(--accent);}
+.news-item time{font-size:.78rem;color:#7b8c94;font-weight:700;letter-spacing:.04em;}
+.news-item h3{font-size:1rem;margin:.35rem 0 .4rem;color:var(--brand-deep);}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+details.faq[open]{border-color:#a9cfda;box-shadow:var(--shadow);}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.97rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s;}
+details.faq[open] summary::after{content:"−";}
+details.faq p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem;}
+
+/* 联系/订阅 */
+.contact{background:var(--brand-deep);color:#dcecf1;border-radius:0;}
+.contact .wrap{padding-block:clamp(2rem,5vw,3.4rem);}
+.contact h2{color:#fff;font-size:clamp(1.4rem,1.05rem + 1vw,1.9rem);margin:.4rem 0 .8rem;}
+.contact p{color:#b9d3db;max-width:46rem;}
+.subscribe{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+.subscribe input{
+  flex:1 1 220px;padding:.7rem 1rem;border-radius:999px;border:1px solid #2f5663;
+  background:#0d2530;color:#e6f2f5;font-family:inherit;font-size:.92rem;
+}
+.subscribe input::placeholder{color:#7fa3ae;}
+.subscribe button{border-radius:999px;padding:.7rem 1.4rem;font-weight:700;background:var(--accent);color:#2b1b0c;border:0;cursor:pointer;font-family:inherit;transition:filter .2s;}
+.subscribe button:hover{filter:brightness(1.08);}
+.contact-note{font-size:.82rem;color:#9dbcc6;margin-top:.7rem;}
+
+/* 页脚 */
+.site-footer{background:#0c1f27;color:#9dbcc6;font-size:.86rem;padding:2rem 0 2.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.5rem;}
+.site-footer h4{color:#e6f2f5;font-size:.92rem;margin:0 0 .6rem;letter-spacing:.04em;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.35rem;}
+.site-footer a{color:#b9d3db;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid #1e3b46;margin-top:1.6rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* 悬浮控件 */
+.floaters{position:fixed;right:14px;bottom:16px;display:flex;flex-direction:column;gap:.6rem;z-index:55;}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  box-shadow:var(--shadow);cursor:pointer;font-family:inherit;font-size:1rem;
+  display:grid;place-items:center;transition:transform .18s ease,opacity .25s ease,background .18s;
+}
+.fab:hover{transform:translateY(-3px);background:var(--brand-soft);}
+#toTop{opacity:0;pointer-events:none;}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.87rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;display:none;place-items:center;padding:1rem;
+  background:rgba(12,31,39,.55);z-index:90;
+}
+.modal.open{display:grid;}
+.modal-panel{
+  background:var(--card);border-radius:18px;max-width:440px;width:100%;
+  padding:1.4rem 1.5rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-panel h3{margin:.2rem 0 .6rem;color:var(--brand-deep);font-size:1.1rem;}
+.modal-panel p{margin:.4rem 0;color:var(--ink-2);font-size:.92rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .process-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .banner{grid-template-columns:1fr;}
+  .quote-strip{grid-template-columns:1fr;}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .nav a{width:100%;border-radius:10px;padding:.65rem .9rem;}
+  .nav-toggle{display:inline-flex;}
+  .header-inner{position:relative;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+}
+@media (max-width:560px){
+  .process-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .work-actions{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"李蓉蓉宋雨川传媒视频",
+      "url":"https://www.lirongrongsongyuchuan-media.example/",
+      "description":"李蓉蓉宋雨川传媒视频专注双人出镜短片的策划、拍摄与后期，呈现人物访谈、城市纪实与品牌影像作品。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.lirongrongsongyuchuan-media.example/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "name":"李蓉蓉宋雨川传媒视频",
+      "slogan":"用双人视角记录真实的人物与城市",
+      "description":"李蓉蓉与宋雨川共同创作的传媒视频品牌，以双人出镜、现场纪实和人物访谈为核心，提供短片策划、拍摄与后期制作。",
+      "logo":"https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"李蓉蓉宋雨川传媒视频主要拍摄哪些内容？",
+          "acceptedAnswer":{"@type":"Answer","text":"主要聚焦双人出镜的人物访谈、城市纪实短片与品牌影像，强调真实语境下的表达与细节记录。"}
+        },
+        {
+          "@type":"Question",
+          "name":"双人出镜短片与常规宣传片有什么不同？",
+          "acceptedAnswer":{"@type":"Answer","text":"双人出镜更接近对话与观察的现场感，节奏舒缓、信息密度高，能在有限篇幅里呈现人物的判断与城市的变化。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何预约一次传媒视频合作？",
+          "acceptedAnswer":{"@type":"Answer","text":"可通过页面底部的合作订阅入口留下需求，或复制页面链接分享给团队成员，我们会在一到两个工作日内给出拍摄方案建议。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="李蓉蓉宋雨川传媒视频 首页">
+      <span class="logo-mark" aria-hidden="true">双人</span>
+      李蓉蓉宋雨川传媒视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#about">关于双人</a>
+      <a href="#works">作品筛选</a>
+      <a href="#process">创作流程</a>
+      <a href="#featured">精选影像</a>
+      <a href="#news">最新动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">双人出镜 · 人物影像 · 城市纪实</span>
+        <h1>李蓉蓉宋雨川<em>传媒视频</em>：把真实人物与城市现场一起收进镜头</h1>
+        <p class="lead">李蓉蓉与宋雨川以双人出镜的方式，长期记录不同职业、不同街区里的真实表达。我们不追求夸张的剪辑代价，而是把注意力放在对话的密度、现场的质感与人物当下的判断，让每一次传媒视频都成为可被反复观看的影像样本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品筛选</a>
+          <a class="btn btn-ghost" href="#contact">预约合作</a>
+        </div>
+        <div class="stats" aria-label="工作室数据概览">
+          <div><strong>126+</strong><span>已完成传媒视频</span></div>
+          <div><strong>9</strong><span>覆盖城市与街区</span></div>
+          <div><strong>4.8/5</strong><span>合作方平均评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80" width="1200" height="900" alt="李蓉蓉宋雨川传媒视频拍摄现场，双人出镜团队在取景器前讨论镜头调度" loading="eager">
+        <figcaption>拍摄现场 · 双人出镜短片取景与镜头调度讨论</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About the duo</span>
+        <h2>关于李蓉蓉与宋雨川：两个人视角，一套完整的影像方法</h2>
+        <p>我们把双人出镜理解为一种叙事结构，而不是简单地增加一个人物镜头。一个人负责提问与引导，另一个人负责观察与衔接，现场因此保留更多未被设计过的瞬间。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-photo">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=80" width="1000" height="625" alt="李蓉蓉在户外访谈中举着话筒与受访者交流，宋雨川在旁记录现场细节" loading="lazy">
+        </figure>
+        <div class="text-card">
+          <h3>从话题到人物，先建立信任</h3>
+          <p>每一条李蓉蓉宋雨川传媒视频都会从一个具体的问题开始：一位学徒如何判断材料，一间小店如何在淡季里活下来，一批年轻人如何重新定义街区的夜晚。我们花大量时间在拍摄前做陌生拜访与资料整理，让镜头开始转动时，受访者已经处在熟悉的语境里。</p>
+          <p>双人出镜的优势在于分工明确：李蓉蓉负责对话的推进与情绪节奏，宋雨川负责机位结构、声音层次与环境细节。两人在现场互相补位，成片因而既有人物面的温度，也有城市面的纵深。</p>
+          <ul class="pill-list">
+            <li>人物访谈影像</li>
+            <li>城市纪实短片</li>
+            <li>品牌人物故事</li>
+            <li>幕后创作解析</li>
+            <li>活动现场记录</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Selected works</span>
+        <h2>传媒视频作品筛选：按题材查找双人出镜短片</h2>
+        <p>用标签切换或直接搜索关键词，快速定位你想看的人物访谈、城市纪实或品牌影像。每张卡片都保留点赞与收藏状态，方便横向比较。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="interview" aria-pressed="false">人物访谈</button>
+        <button class="chip" type="button" data-filter="city" aria-pressed="false">城市纪实</button>
+        <button class="chip" type="button" data-filter="brand" aria-pressed="false">品牌影像</button>
+        <div class="search-box">
+          <label class="visually-hidden" for="workSearch">搜索作品</label>
+          <input id="workSearch" type="search" placeholder="搜索片名或关键词" autocomplete="off">
+        </div>
+        <p class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></p>
+      </div>
+      <div class="work-grid" id="workGrid">
+
+        <article class="work-card" data-cat="interview" data-keywords="人物访谈 手艺人 纪录片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="人物访谈短片《手艺人》封面，李蓉蓉与宋雨川在狭窄工作间里采访受访者" loading="lazy">
+            <span class="work-tag">人物访谈</span>
+          </figure>
+          <div class="work-body">
+            <h3>《手艺人》第 12 集：一间制陶铺的十年</h3>
+            <p>双人出镜的访谈结构让话题从泥料的湿度自然过渡到生意的起伏，成片保留了整整两分钟未被剪断的手部特写。</p>
+            <p class="work-meta">片长 18 分钟 · 2026 年 8 月</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-base="86">点赞 <span class="like-count">86</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="city" data-keywords="城市纪实 街区 夜晚 摆摊">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="城市纪实短片封面，清晨街道上宋雨川推着稳定器记录摊位出摊过程" loading="lazy">
+            <span class="work-tag">城市纪实</span>
+          </figure>
+          <div class="work-body">
+            <h3>《早市九点》——街区在清晨如何醒来</h3>
+            <p>凌晨四点集合拍摄，李蓉蓉在摊主之间穿梭聊天，宋雨川用双机位记录街面的光线变化与人群流速。</p>
+            <p class="work-meta">片长 12 分钟 · 2026 年 6 月</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-base="64">点赞 <span class="like-count">64</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="brand" data-keywords="品牌影像 创始人 访谈 短纪录片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="品牌影像短片封面，双人出镜团队在会议室与品牌创始人进行长镜头问答" loading="lazy">
+            <span class="work-tag">品牌影像</span>
+          </figure>
+          <div class="work-body">
+            <h3>《一次长谈》——从第一间店到第七间店</h3>
+            <p>不谈口号，只拍判断。我们把创始人最犹豫的三个问题留在了成片里，反而让品牌拥有了更稳定的信任感。</p>
+            <p class="work-meta">片长 24 分钟 · 2026 年 4 月</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-base="112">点赞 <span class="like-count">112</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="interview" data-keywords="人物访谈 青年 创作者 幕后">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="人物访谈短片封面，受访者在自然光下回应李蓉蓉的提问，神情专注" loading="lazy">
+            <span class="work-tag">人物访谈</span>
+          </figure>
+          <div class="work-body">
+            <h3>《把甲方忘了》——三位年轻创作者的对谈</h3>
+            <p>双人出镜主持让提问形成交替，受访者的回答因此没有走向标准答案，而是暴露了真实的挣扎与取舍。</p>
+            <p class="work-meta">片长 21 分钟 · 2026 年 3 月</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-base="97">点赞 <span class="like-count">97</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="city" data-keywords="城市纪实 交通 通勤 观察">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="城市纪实短片封面，地铁站台通勤人群，镜头以固定机位记录早晚高峰" loading="lazy">
+            <span class="work-tag">城市纪实</span>
+          </figure>
+          <div class="work-body">
+            <h3>《八点二十》——一次通勤路上的对照实验</h3>
+            <p>李蓉蓉随机加入三位素不相识的通勤者，宋雨川沿线路跟拍，两个人的记录拼出同一座城市的两种速度。</p>
+            <p class="work-meta">片长 15 分钟 · 2026 年 1 月</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-base="58">点赞 <span class="like-count">58</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="brand" data-keywords="品牌影像 活动 现场记录 双人出镜">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="品牌影像短片封面，活动现场灯光下双人出镜主持正在进行成果发布" loading="lazy">
+            <span class="work-tag">品牌影像</span>
+          </figure>
+          <div class="work-body">
+            <h3>《现场三小时》——一场发布会的另一种拍法</h3>
+            <p>我们用双人叙事替代常规的宣传片串场，把发布会背后的筹备、焦虑与临场调整一起放进了作品。</p>
+            <p class="work-meta">片长 9 分钟 · 2025 年 11 月</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" type="button" data-base="74">点赞 <span class="like-count">74</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的作品，试试更换标签或缩短搜索词。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">How we work</span>
+        <h2>幕后创作解析：一条传媒视频如何从问题变成成片</h2>
+        <p>我们公开完整的工作路径，因为可信的影像来自透明的流程。以下四个阶段适用于大部分李蓉蓉宋雨川传媒视频项目。</p>
+      </div>
+      <div class="process-grid">
+        <div class="step">
+          <span class="num">01</span>
+          <h3>议题整理</h3>
+          <p>先把抽象需求翻译成三个可以拍摄的具体问题，再确认受访者、场地与拍摄窗口。此阶段产出一页纸的拍摄大纲，避免现场即兴跑题。</p>
+        </div>
+        <div class="step">
+          <span class="num">02</span>
+          <h3>前期探场</h3>
+          <p>李蓉蓉与宋雨川共同到场，确定光线走向、环境声来源与双人出镜的走位关系，提前解决机位冲突，让拍摄当天足够安静。</p>
+        </div>
+        <div class="step">
+          <span class="num">03</span>
+          <h3>现场拍摄</h3>
+          <p>以双机位加独立收声为基础配置，保留长镜头与即兴对话。李蓉蓉专注对话推进，宋雨川负责构图与声音层次，减少后期修补成本。</p>
+        </div>
+        <div class="step">
+          <span class="num">04</span>
+          <h3>后期与交付</h3>
+          <p>初剪保留信息密度，精剪控制节奏。我们同步提供横版与竖版两个版本，并附上镜头素材清单与字幕文件，方便多平台使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="featured">
+    <div class="wrap">
+      <div class="banner">
+        <img src="https://images.unsplash.com/photo-1493815793585-d94ccbc86df8?auto=format&fit=crop&w=1100&q=80" width="1100" height="730" alt="李蓉蓉宋雨川传媒视频精选影像画面，街头采访中两人并肩站立与受访者交谈" loading="lazy">
+        <div class="banner-text">
+          <span class="kicker">Featured film</span>
+          <h2>年度精选《街角与来客》：一条关于“留下”的双人出镜短片</h2>
+          <p>这部作品用三个月跟拍一条正在变化的街角，记录了面包店、修表铺与社区裁缝店的相继更替。李蓉蓉负责与店主的长谈，宋雨川在街对面用固定机位记录人流与招牌的更替。成片没有使用旁白，所有信息都来自现场的声音与两人的提问。</p>
+          <p>我们希望在传媒视频里保留一种耐心：让观众有时间记住一个人的表情，也有时间意识到街区的变化并非一夜之间发生。</p>
+        </div>
+      </div>
+      <div class="quote-strip">
+        <div class="quote">“双人出镜最大的价值，是让对方不必在一次提问里回答所有问题。”<strong>—— 李蓉蓉</strong></div>
+        <div class="quote">“镜头可以不说话，但不能没有立场。我们把立场放在观察的时长里。”<strong>—— 宋雨川</strong></div>
+        <div class="quote">“好的传媒视频不是信息多，而是信息之间留了呼吸的地方。”<strong>—— 李蓉蓉宋雨川传媒视频</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Latest updates</span>
+        <h2>最新动态：拍摄计划、幕后发布与影像观察</h2>
+        <p>这里同步李蓉蓉宋雨川传媒视频的近期行程与行业观察，方便合作方了解我们的项目节奏与选题方向。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>《手艺人》第二季启动，新增两位受访者</h3>
+          <p>本季将走进乐器修复与旧书装帧两个行当，双人出镜结构保留，但会增加一次“同行对谈”，让技艺的比较更直接地出现在镜头里。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>城市纪实单元新增夜间拍摄规范</h3>
+          <p>为了不打扰街区居民，我们公布了夜间拍摄的静音与布光规范，包括不使用强频闪、车辆不进巷、拍摄前完成一次商户告知。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>品牌影像合作案例整理发布</h3>
+          <p>我们整理了近两年完成的品牌人物故事，形成一份可直接对比的案例说明，包含拍摄周期、成片时长与后期交付清单。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>双机位工作流升级，声音更干净了</h3>
+          <p>宋雨川调整了双人出镜时的话筒分配方式，环境声与对话声被分层记录，后期人声清晰度明显提升，访谈段落更耐听。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题：关于双人出镜与传媒视频合作</h2>
+        <p>如果你第一次接触我们的工作方式，可以从下面几个问题开始了解。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>李蓉蓉宋雨川传媒视频主要拍摄哪些内容？</summary>
+          <p>目前集中在三块：人物访谈影像、城市纪实短片和品牌人物故事。三者共享同一套双人出镜的方法，区别在于受访者的身份和成片的传播场景。</p>
+        </details>
+        <details class="faq">
+          <summary>双人出镜与常规宣传片有什么不同？</summary>
+          <p>双人出镜更接近对话与观察的现场感，节奏相对舒缓，信息密度高。它不靠大场面制造记忆点，而依靠真实的提问与回应，让观众相信画面里的人是来真的。</p>
+        </details>
+        <details class="faq">
+          <summary>一条短片的周期通常需要多久？</summary>
+          <p>标准项目从前期整理到成片交付大约三到四周。若涉及跨城市拍摄或受访者档期较长，会延长到六周左右。前期探场与议题整理决定成败，我们不会压缩这一步。</p>
+        </details>
+        <details class="faq">
+          <summary>如何预约一次传媒视频合作？</summary>
+          <p>在最下方的合作入口留下你的需求与期望时间，或者直接把本页链接复制给团队负责人。我们会在工作日内回复一版初步方案，包含镜头思路与预算区间。</p>
+        </details>
+        <details class="faq">
+          <summary>成片会提供哪些版本？</summary>
+          <p>默认提供横版主线版本与竖版短版本，并附上字幕文件与一份镜头素材清单。如需额外的访谈加长版，可以在前期沟通时一并确认。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <span class="kicker" style="color:#f0b070;">Let's talk</span>
+      <h2>合作入口：把你的题目交给双人出镜团队</h2>
+      <p>无论是一条人物访谈、一组城市纪实短片，还是一段品牌人物故事，我们都可以从一次二十多分钟的电话开始。告诉我们你希望被记住的那句话，剩下的交给现场。</p>
+      <form class="subscribe" id="subForm" novalidate>
+        <label class="visually-hidden" for="contactInput">留下联系方式或需求简述</label>
+        <input id="contactInput" type="text" placeholder="留下邮箱或需求简述，例如：人物访谈短片 / 两周内拍摄" autocomplete="on">
+        <button type="submit">提交合作意向</button>
+      </form>
+      <p class="contact-note">提交后我们会用一次简短回访确认细节；你也可以通过页面右下角的复制链接按钮，把本页分享给项目相关同事。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>李蓉蓉宋雨川传媒视频</h4>
+        <p>双人出镜的人物影像与城市纪实品牌，专注传媒视频的策划、拍摄与后期制作。用对话取代旁白，用观察取代装饰。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于双人</a></li>
+          <li><a href="#works">作品筛选</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <ul>
+          <li><a href="#works">双人出镜短片</a></li>
+          <li><a href="#works">人物访谈影像</a></li>
+          <li><a href="#works">城市纪实视频</a></li>
+          <li><a href="#featured">幕后创作解析</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 李蓉蓉宋雨川传媒视频 · 专注双人出镜传媒视频作品</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button class="fab" id="shareBtn" type="button" aria-label="分享本页">分享</button>
+  <button class="fab" id="copyBtn" type="button" aria-label="复制页面链接">复制</button>
+  <button class="fab" id="toTop" type="button" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal-panel">
+    <h3 id="shareTitle">分享这段双人影像</h3>
+    <p>把链接发给合作方或朋友，一起看李蓉蓉宋雨川传媒视频的最新双人出镜短片。</p>
+    <p id="shareLink" style="word-break:break-all;color:#1f6f8b;font-weight:600;"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close-modal>关闭</button>
+      <button class="btn btn-primary" type="button" id="modalCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 进度条 */
+  var progress = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = pct + '%';
+    var toTop = document.getElementById('toTop');
+    if(h.scrollTop > 520){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 页内锚点高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks
+    .map(function(a){ return document.querySelector(a.getAttribute('href')); })
+    .filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var active = a.getAttribute('href') === '#' + en.target.id;
+            if(active){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-55% 0px -40% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('workSearch');
+  var feedback = document.getElementById('searchFeedback');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyNote.hidden = visible !== 0;
+    if(q){
+      feedback.textContent = '搜索“' + searchInput.value.trim() + '”找到 ' + visible + ' 条相关作品。';
+    } else {
+      feedback.textContent = '';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var likeCount = card.querySelector('.like-count');
+    var saveBtn = card.querySelector('.save-btn');
+
+    likeBtn.addEventListener('click', function(){
+      var base = parseInt(likeBtn.getAttribute('data-base'), 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      likeCount.textContent = n;
+      showToast(liked ? '已点赞这条传媒视频' : '已取消点赞');
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的片单' : '已取消收藏');
+    });
+  });
+
+  /* 分享弹窗与复制链接 */
+  var shareModal = document.getElementById('shareModal');
+  var shareLink = document.getElementById('shareLink');
+
+  function openShare(){
+    shareLink.textContent = window.location.href;
+    shareModal.classList.add('open');
+    document.getElementById('modalCopy').focus();
+  }
+  function closeShare(){
+    shareModal.classList.remove('open');
+  }
+  document.getElementById('shareBtn').addEventListener('click', openShare);
+  shareModal.addEventListener('click', function(e){
+    if(e.target === shareModal || e.target.hasAttribute('data-close-modal')){ closeShare(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && shareModal.classList.contains('open')){ closeShare(); }
+  });
+
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copyLink();
+    closeShare();
+  });
+
+  /* 合作订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var contactInput = document.getElementById('contactInput');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (contactInput.value || '').trim();
+    if(val.length < 4){
+      showToast('请填写有效的邮箱或需求简述');
+      contactInput.focus();
+      return;
+    }
+    showToast('已收到合作意向，我们会尽快联系你');
+    contactInput.value = '';
+  });
+})();
+</script>
+</body>
+</html>
